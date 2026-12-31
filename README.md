@@ -57,7 +57,7 @@ This version directly accesses the ATmega328P hardware registers using AVR C.
 - Understanding GPIO configuration and internal pull-up resistors.
 - Implementing non-blocking timing logic.
 - Working with 16-bit hardware timers and extending timer measurements using overflow interrupts.
-- Understanding interrupt handling and atomic access to shared variables.
+- Understanding interrupt handling.
 - Configuring UART communication without using the Arduino Serial library.
 - Implementing a state machine for controlling game operation.
 - Understanding pseudorandom number generation in embedded C.
@@ -69,7 +69,7 @@ This version directly accesses the ATmega328P hardware registers using AVR C.
 - ATmega328P
 - Timer1 and UART
 - Tinkercad Simulation
-
----
+## Tinkercad Simulation
+Click the link to view simulation
 
 **Project Goal:** To gain practical experience in embedded systems by implementing the same application using both high-level Arduino libraries and low-level register manipulation.
