@@ -51,7 +51,7 @@ This version directly accesses the ATmega328P hardware registers using AVR C.
 - UART configuration using `UCSR0A`, `UCSR0B`, `UCSR0C` and `UBRR0`
 - Pseudorandom number generation using a Linear Congruential Generator (LCG)
 
-## Key Learning Outcomes
+## 3. Key Learning Outcomes
 
 - Understanding the difference between Arduino library functions and direct register-level programming.
 - Understanding GPIO configuration and internal pull-up resistors.
@@ -62,14 +62,14 @@ This version directly accesses the ATmega328P hardware registers using AVR C.
 - Implementing a state machine for controlling game operation.
 - Understanding pseudorandom number generation in embedded C.
 
-## Technologies Used
+## 4. Technologies Used
 
 - C / Embedded C
 - Arduino Framework
 - ATmega328P
 - Timer1 and UART
 - Tinkercad Simulation
-## Tinkercad Simulation
+## 5. Tinkercad Simulation
 Click the link to view simulation
 
 **Project Goal:** To gain practical experience in embedded systems by implementing the same application using both high-level Arduino libraries and low-level register manipulation.
