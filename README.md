@@ -71,5 +71,6 @@ This version directly accesses the ATmega328P hardware registers using AVR C.
 - Tinkercad Simulation
 ## 5. Tinkercad Simulation
 Click the link to view simulation
+https://www.tinkercad.com/things/ikxSKIUM4rZ-reaction-timer-game?sharecode=X6P73AL1tppVxQAWoLz7Dh9_GwSnjoPIfb5evc6g5o8
 
 **Project Goal:** To gain practical experience in embedded systems by implementing the same application using both high-level Arduino libraries and low-level register manipulation.
